@@ -1597,7 +1597,8 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E6"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_KNOCK_RETARD_2", "path": "Engine", "fmt": { "len": 8, "max": 95.25, "min": -96, "mul": 3, "div": 4,             "sign": true, "unit": "degrees" }, "name": "Knock retard 2"},
-    {"id": "CUPRA_EOT_V2",         "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "CUPRA_EOT_V2",         "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "CUPRA_EOT_7E0_V2",     "path": "Engine", "fmt": { "len": 8, "max": 195,   "min": -60,                     "add": -60,               "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10E7"}, "freq": 1,
   "signals": [
@@ -1679,7 +1680,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1102"}, "freq": 5,
   "signals": [
-    {"id": "CUPRA_EOT_7E0_V2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "CUPRA_EOT_7E0_V3", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1104"}, "freq": 1,
   "signals": [
@@ -6008,10 +6009,10 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3841"}, "freq": 30,
   "signals": [
-    {"id": "CUPRA_MQB_TCM_ODO",   "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729.5, "div": 10,                      "unit": "kilometers" },                             "name": "Odometer",          "suggestedMetric": "odometer"},
+    {"id": "CUPRA_MQB_TCM_ODO",   "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729.5, "div": 10,                      "unit": "kilometers" },                             "name": "Odometer"},
     {"id": "CUPRA_ODO_MILEAGE_1", "path": "Trips", "fmt": { "len": 24, "max": 16777215,                                "unit": "kilometers" },                   "name": "Odometer, mileage 1"},
-    {"id": "CUPRA_ODO_V1",        "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729,   "div": 10,                      "unit": "kilometers" },                             "name": "Odometer",          "suggestedMetric": "odometer"},
-    {"id": "CUPRA_ODO_TCM_1",     "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 4294967295,                                  "unit": "kilometers" },                             "name": "Odometer (TCM #1)", "suggestedMetric": "odometer"}
+    {"id": "CUPRA_ODO_V1",        "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 429496729,   "div": 10,                      "unit": "kilometers" },                             "name": "Odometer"},
+    {"id": "CUPRA_ODO_TCM_1",     "path": "Trips", "fmt": { "len": 32, "blsb": true,    "max": 4294967295,                                  "unit": "kilometers" },                             "name": "Odometer (TCM #1)"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3852"}, "freq": 0.25,
   "signals": [
