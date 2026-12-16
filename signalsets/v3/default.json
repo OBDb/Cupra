@@ -206,19 +206,23 @@
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1B"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_PQ35_FL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
+    {"id": "CUPRA_PQ35_FL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
+    {"id": "CUPRA_AWD_FL_VSS",  "path": "Movement", "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "kilometersPerHour" }, "name": "Front left wheel speed at the all-wheel-drive coupling"}
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1C"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_PQ35_FR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
+    {"id": "CUPRA_PQ35_FR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
+    {"id": "CUPRA_AWD_FR_VSS",  "path": "Movement", "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "kilometersPerHour" }, "name": "Front right wheel speed at the all-wheel-drive coupling"}
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1D"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_PQ35_RL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
+    {"id": "CUPRA_PQ35_RL_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
+    {"id": "CUPRA_AWD_RL_VSS",  "path": "Movement", "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed at the all-wheel-drive coupling"}
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2B1E"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_PQ35_RR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+    {"id": "CUPRA_PQ35_RR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
+    {"id": "CUPRA_AWD_RR_VSS",  "path": "Movement", "fmt": { "len": 16, "max": 6553,   "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed at the all-wheel-drive coupling"}
   ]},
 { "hdr": "70F", "rax": "779", "fcm1": true, "dbg": true, "cmd": {"22": "2BE4"}, "freq": 1,
   "signals": [
@@ -625,7 +629,7 @@
   ]},
 { "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2206"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_FLI_V2", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
+    {"id": "CUPRA_FLI_V3", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "220C"}, "freq": 5,
   "signals": [
@@ -634,6 +638,14 @@
 { "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2211"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_PQ35_CHG_AIR_P", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Charge air pressure"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2243"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_OIL_DIST_SINCE", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Oil change service: distance since last service"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "2244"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_OIL_DAYS_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil change service: days since last service"}
   ]},
 { "hdr": "714", "rax": "77E", "din": "03", "dbg": true, "cmd": {"22": "224B"}, "freq": 300,
   "signals": [
@@ -652,6 +664,30 @@
   "signals": [
     {"id": "CUPRA_FLV",     "path": "Fuel", "fmt": { "len": 16, "max": 255,      "div": 8, "unit": "liters" }, "name": "Fuel remaining",   "suggestedMetric": "fuelTankLevel"},
     {"id": "CUPRA_FLI_714", "path": "Fuel", "fmt": { "len": 16, "max": 8191.875, "div": 8, "unit": "liters" }, "name": "Fuel level input", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A0"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_OIL_DIST_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Oil change service: distance interval"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A1"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_OIL_DAYS_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Oil change service: interval in days"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A4"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_INSP_DIST_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Inspection service: distance interval"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A5"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_INSP_DAYS_INTERVAL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Inspection service: interval in days"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A6"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_INSP_DIST_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 6553500, "mul": 100, "unit": "kilometers" }, "name": "Inspection service: distance since last service"}
+  ]},
+{ "hdr": "714", "rax": "77E", "fcm1": true, "dbg": true, "cmd": {"22": "22A7"}, "freq": 30,
+  "signals": [
+    {"id": "CUPRA_SRV_INSP_DAYS_SINCE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Inspection service: days since last service"}
   ]},
 { "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "22B0"}, "freq": 30,
   "signals": [
@@ -1258,12 +1294,14 @@
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "100C"}, "freq": 30,
   "signals": [
     {"id": "CUPRA_FUEL_LVL_2",      "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel level variant"},
-    {"id": "CUPRA_7E0_100C_B0_RAW", "path": "Fuel", "fmt": { "len": 16, "max": 65535,              "unit": "scalar" }, "name": "Read 100C byte 0, raw"}
+    {"id": "CUPRA_7E0_100C_B0_RAW", "path": "Fuel", "fmt": { "len": 16, "max": 65535,              "unit": "scalar" }, "name": "Read 100C byte 0, raw"},
+    {"id": "CUPRA_FLI_V2",          "path": "Fuel", "fmt": { "len": 16, "max": 655,    "div": 100, "unit": "liters" }, "name": "Fuel level",            "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "100D"}, "freq": 0.25,
   "signals": [
     {"id": "CUPRA_GEAR_ENGAGED", "path": "Transmission", "fmt": { "len": 8, "max": 255,                            "unit": "scalar" }, "name": "Gear engaged"},
-    {"id": "CUPRA_PQ35_GEAR",    "path": "Transmission", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "scalar" }, "name": "Current gear"}
+    {"id": "CUPRA_PQ35_GEAR",    "path": "Transmission", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "scalar" }, "name": "Current gear"},
+    {"id": "CUPRA_GEAR",         "path": "Transmission", "fmt": { "len": 8, "max": 255,                            "unit": "scalar" }, "name": "Gear engaged", "suggestedMetric": "gear"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "1010"}, "freq": 0.25,
   "signals": [
@@ -1656,9 +1694,10 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F9"}, "freq": 5,
   "signals": [
-    {"id": "CUPRA_EXH_GAS_T_SENS_4_7E0", "path": "Engine", "fmt": { "len": 16, "max": 3003,   "min": -3549,  "div": 10, "add": -273.1, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 4"},
-    {"id": "CUPRA_PQ35_DPF_OUT_T",       "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"},
-    {"id": "CUPRA_EARLY_DPF_OUT_T",      "path": "Engine", "fmt": { "len": 16, "max": 1200,                  "div": 10,                              "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
+    {"id": "CUPRA_EXH_GAS_T_SENS_4_7E0", "path": "Engine",     "fmt": { "len": 16, "max": 3003,   "min": -3549,  "div": 10, "add": -273.1, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature sensor 4"},
+    {"id": "CUPRA_PQ35_DPF_OUT_T",       "path": "Engine",     "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"},
+    {"id": "CUPRA_EARLY_DPF_OUT_T",      "path": "Engine",     "fmt": { "len": 16, "max": 1200,                  "div": 10,                              "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"},
+    {"id": "CUPRA_DPF_OUT_T",            "path": "Engine.DPF", "fmt": { "len": 16, "max": 6280,   "min": -273.1, "div": 10, "add": -273.1,               "unit": "celsius" }, "name": "Diesel particulate filter outlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10FA"}, "freq": 1,
   "signals": [
@@ -1740,8 +1779,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111A"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_INSTANT_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "liters" }, "name": "Instant fuel flow"},
-    {"id": "CUPRA_PQ35_FUEL_FLOW",    "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "liters" }, "name": "Fuel flow rate"}
+    {"id": "CUPRA_INSTANT_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "liters"        }, "name": "Instant fuel flow"},
+    {"id": "CUPRA_PQ35_FUEL_FLOW",    "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "liters"        }, "name": "Fuel flow rate"},
+    {"id": "CUPRA_FUEL_RATE_V2",      "path": "Fuel", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "litersPerHour" }, "name": "Fuel flow rate",    "suggestedMetric": "fuelRate"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111B"}, "freq": 1,
   "signals": [
@@ -1878,7 +1918,7 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "113F"}, "freq": 30,
   "signals": [
     {"id": "CUPRA_FUEL_CONS",    "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters"        }, "name": "Fuel consumption"},
-    {"id": "CUPRA_FUEL_RATE_V2", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "litersPerHour" }, "name": "Fuel rate"}
+    {"id": "CUPRA_FUEL_RATE_V3", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "litersPerHour" }, "name": "Fuel rate"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1140"}, "freq": 1,
   "signals": [
@@ -1920,12 +1960,14 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "114E"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_SOOT_MASS_MEAS", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Soot mass measured"}
+    {"id": "CUPRA_SOOT_MASS_MEAS", "path": "Engine.DPF", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Soot mass measured"},
+    {"id": "CUPRA_DPF_SOOT_MEAS",  "path": "Engine.DPF", "fmt": { "len": 16, "max": 327,    "min": -327,    "div": 100, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot mass, measured", "description": "Grams."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "114F"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_ENG_114F_RAW",        "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535,              "unit": "scalar"  }, "name": "Unidentified engine value, raw count"},
-    {"id": "CUPRA_PQ35_SOOT_MASS_CALC", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Soot mass calculated"}
+    {"id": "CUPRA_PQ35_SOOT_MASS_CALC", "path": "Engine.DPF", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Soot mass calculated"},
+    {"id": "CUPRA_DPF_SOOT_CALC",       "path": "Engine.DPF", "fmt": { "len": 16, "max": 655,    "div": 100, "unit": "unknown" }, "name": "Diesel particulate filter soot mass, calculated", "description": "Grams."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1150"}, "freq": 1,
   "signals": [
@@ -2119,9 +2161,10 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11B2"}, "freq": 5,
   "signals": [
-    {"id": "CUPRA_EXH_GAS_T_SENS_3_V2",  "path": "Engine", "fmt": { "len": 16, "max": 3003,   "min": -3549,  "div": 10, "add": -273.1, "sign": true,                    "unit": "celsius" }, "name": "Exhaust gas temperature sensor 3"},
-    {"id": "CUPRA_PQ35_DPF_IN_T",        "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "nullmin": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"},
-    {"id": "CUPRA_EXH_GAS_T_SENS_3_7E0", "path": "Engine", "fmt": { "len": 16, "max": 6280,   "min": -273,   "div": 10, "add": -273.1,                                  "unit": "celsius" }, "name": "Exhaust gas temperature sensor 3"}
+    {"id": "CUPRA_EXH_GAS_T_SENS_3_V2",  "path": "Engine",     "fmt": { "len": 16, "max": 3003,   "min": -3549,  "div": 10, "add": -273.1, "sign": true,                    "unit": "celsius" }, "name": "Exhaust gas temperature sensor 3"},
+    {"id": "CUPRA_PQ35_DPF_IN_T",        "path": "Engine",     "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1,               "nullmin": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"},
+    {"id": "CUPRA_EXH_GAS_T_SENS_3_7E0", "path": "Engine",     "fmt": { "len": 16, "max": 6280,   "min": -273,   "div": 10, "add": -273.1,                                  "unit": "celsius" }, "name": "Exhaust gas temperature sensor 3"},
+    {"id": "CUPRA_DPF_IN_T",             "path": "Engine.DPF", "fmt": { "len": 16, "max": 6280,   "min": -273.1, "div": 10, "add": -273.1,                                  "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "11B5"}, "freq": 5,
   "signals": [
@@ -3135,7 +3178,8 @@
   "signals": [
     {"id": "CUPRA_FUEL_T_7E0_V2", "path": "Engine", "fmt": { "len": 16, "max": 300,        "min": -40,    "div": 10, "add": -273.1, "nullmin": -40, "nullmax": 300, "unit": "celsius" }, "name": "Fuel temperature"},
     {"id": "CUPRA_PQ35_FUEL_T",   "path": "Engine", "fmt": { "len": 16, "max": 6280.4,     "min": -273.1, "div": 10, "add": -273.1,                                 "unit": "celsius" }, "name": "Fuel temperature"},
-    {"id": "CUPRA_162D_RAW",      "path": "Engine", "fmt": { "len": 32, "max": 4294967295,                                                                          "unit": "scalar"  }, "name": "Engine read 162D, raw count"}
+    {"id": "CUPRA_162D_RAW",      "path": "Engine", "fmt": { "len": 32, "max": 4294967295,                                                                          "unit": "scalar"  }, "name": "Engine read 162D, raw count"},
+    {"id": "CUPRA_FUEL_T_V2",     "path": "Fuel",   "fmt": { "len": 16, "max": 6280,       "min": -273.1, "div": 10, "add": -273.1,                                 "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1631"}, "freq": 1,
   "signals": [
@@ -3803,7 +3847,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208C"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_DPF_SOOT_MEAS",     "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100,              "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot measured"},
+    {"id": "CUPRA_DPF_SOOT_MEAS_V2",  "path": "Engine", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100,              "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot measured"},
     {"id": "CUPRA_SOOT_MASS_MEAS_V2", "path": "Engine", "fmt": { "len": 16, "max": 127, "min": -128, "div": 256, "add": -128,               "unit": "unknown" }, "name": "Soot mass measured"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "03", "dbg": true, "cmd": {"22": "208D"}, "freq": 30,
@@ -5789,7 +5833,7 @@
           "3": { "description": "Drive",   "value": "DRIVE" }
         }}
     },
-    {"id": "CUPRA_GEAR", "path": "Transmission", "name": "Current gear", "description": "The automatic transmission gear.", "suggestedMetric": "gear", "fmt": {"len": 8, "map": {
+    {"id": "CUPRA_GEAR_V2", "path": "Transmission", "name": "Current gear", "description": "The automatic transmission gear.", "suggestedMetric": "gear", "fmt": {"len": 8, "map": {
           "1":  { "description": "Reverse",      "value": "REVERSE" },
           "3":  { "description": "First gear",   "value": "1" },
           "4":  { "description": "Second gear",  "value": "2" },
