@@ -263,6 +263,14 @@
   "signals": [
     {"id": "CUPRA_DRIVE_SHFT_SPD_SENS", "path": "Movement", "fmt": { "len": 32, "max": 1073741823, "min": -1073741824, "div": 2, "sign": true, "unit": "rpm" }, "name": "Drive shaft speed"}
   ]},
+{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "028B"}, "freq": 1,
+  "signals": [
+    {"id": "CUPRA_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.2949999999, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
+  ]},
+{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "084F"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_CHG_PLUG_LOCK_CODE", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "scalar" }, "name": "Charge plug lock code"}
+  ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "123A"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_BZE_Q_LAD",  "path": "Engine", "fmt": {           "len": 32, "max": 429496729, "div": 10, "unit": "ampereHours" }, "name": "Bze_q_lad"},
@@ -280,6 +288,10 @@
     {"id": "CUPRA_HV_EM_NV_PWR_LIMITATION",        "path": "Engine",  "fmt": {"bix": 24, "len": 8,  "max": 12750,   "mul": 50,              "unit": "watts"         }, "name": "Electric motor non-vehicle power limitation"},
     {"id": "CUPRA_NV_ENERGY_REQUIREMENT",          "path": "Battery", "fmt": {"bix": 32, "len": 8,  "max": 12.75,   "mul": 50, "div": 1000, "unit": "kilowattHours" }, "name": "Non-vehicle energy requirement"},
     {"id": "CUPRA_HV_EM_HVBAT_ENERGY_INFORMATION", "path": "Battery", "fmt": {"bix": 40, "len": 16, "max": 3276.75, "mul": 50, "div": 1000, "unit": "kilowattHours" }, "name": "Electric motor battery energy"}
+  ]},
+{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "15D5"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_CHARGE_STATE_RAW", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Charging state, raw code"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "22E4"}, "freq": 1,
   "signals": [
@@ -867,6 +879,15 @@
   "signals": [
     {"id": "CUPRA_AIR_L_LEVEL", "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 1.275, "div": 200, "unit": "scalar" }, "name": "Air intake level, left"}
   ]},
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "0300"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_DC_INLET_T_1", "path": "Battery", "fmt": {           "len": 16, "max": 6498.5, "min": -55, "div": 10, "add": -55, "unit": "celsius" }, "name": "DC inlet temperature, sensor 1"},
+    {"id": "CUPRA_DC_INLET_T_2", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 6498.5, "min": -55, "div": 10, "add": -55, "unit": "celsius" }, "name": "DC inlet temperature, sensor 2"}
+  ]},
+{ "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "080F"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_CONVERTER_T_1", "path": "Battery", "fmt": { "len": 16, "max": 3276.8, "min": -3276.7, "div": 10, "add": -3276.7, "unit": "celsius" }, "name": "Converter temperature, sensor 1"}
+  ]},
 { "hdr": "744", "rax": "7AE", "fcm1": true, "dbg": true, "cmd": {"22": "103D"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_OBC_HVDC_C", "path": "Battery", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "amps" }, "name": "On-board charger, hv/dc current"}
@@ -1043,10 +1064,24 @@
   "signals": [
     {"id": "CUPRA_HVBAT_KWH_V2", "path": "Battery", "fmt": { "len": 16, "max": 3276.75, "div": 20, "unit": "kilowattHours" }, "name": "HV battery energy", "suggestedMetric": "tractionBatteryCapacity", "description": "Energy stored in the high voltage battery"}
   ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0301"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_AC_REFRIG_P_1", "path": "Climate", "fmt": {           "len": 16, "max": 3276.75,             "div": 20,             "unit": "bars"    }, "name": "Refrigerant pressure, sensor 1"},
+    {"id": "CUPRA_AC_REFRIG_T_1", "path": "Climate", "fmt": {"bix": 16, "len": 16, "max": 6513.5,  "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Refrigerant temperature, sensor 1"}
+  ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0800"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_AC_COMPRESSOR_PWR_ACT", "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535, "nullmax": 65535, "unit": "watts" }, "name": "A/C compressor power, actual"},
-    {"id": "CUPRA_AC_CMPR_PWR_ACT",       "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,                   "unit": "watts" }, "name": "A/C compressor power, actual"}
+    {"id": "CUPRA_AC_COMPRESSOR_PWR_ACT", "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,           "nullmax": 65535, "unit": "watts" }, "name": "A/C compressor power, actual"},
+    {"id": "CUPRA_AC_CMPR_PWR_ACT",       "path": "Climate", "fmt": {"bix": 40, "len": 16, "max": 65535,                             "unit": "watts" }, "name": "A/C compressor power, actual"},
+    {"id": "CUPRA_AC_CMPR_I",             "path": "Climate", "fmt": {"bix": 56, "len": 8,  "max": 127.5, "div": 2, "nullmax": 127,   "unit": "amps"  }, "name": "A/C compressor current"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "0801"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_HEATER_I", "path": "Climate", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Cabin heater current"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "08A8"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_AC_REFRIG_T", "path": "Climate", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Refrigerant temperature"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "2603"}, "freq": 1,
   "signals": [
@@ -1103,6 +1138,14 @@
     {"id": "CUPRA_CLIMATE_FR_R_DEFL_T", "path": "Engine",  "fmt": { "len": 8,  "max": 84.915,                               "div": 3,                "unit": "celsius" }, "name": "Front right deflector temperature"},
     {"id": "CUPRA_FR_DEFL_T",           "path": "Climate", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8,               "div": 10, "sign": true, "unit": "celsius" }, "name": "Temperature, front right deflector"}
   ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "260F"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_LOWER_LEFT_T", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Lower left vent temperature"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2610"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_LOWER_RIGHT_T", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Lower right vent temperature"}
+  ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "2611"}, "freq": 5,
   "signals": [
     {"id": "CUPRA_CLIMATE_LEG_DEFL_T", "path": "Engine",  "fmt": { "len": 8, "max": 84.915,               "div": 3, "unit": "celsius" }, "name": "Leg deflector temperature"},
@@ -1119,6 +1162,10 @@
     {"id": "CUPRA_HVAC_IAT",   "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10,  "sign": true,                 "unit": "celsius" }, "name": "Temperature, interior"},
     {"id": "CUPRA_CABIN_T",    "path": "Engine", "fmt": { "len": 16, "max": 100,    "min": -3276.8, "div": 10,  "sign": true, "nullmax": 100, "unit": "celsius" }, "name": "Cabin temperature"},
     {"id": "CUPRA_C7_CABIN_T", "path": "Engine", "fmt": { "len": 16, "max": 127.99, "min": -128,    "div": 256, "sign": true,                 "unit": "celsius" }, "name": "Cabin temperature"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2614"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_SOLAR_L_IDX", "path": "Climate", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "scalar" }, "name": "Solar load index, left"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "261E"}, "freq": 1,
   "signals": [
@@ -1153,10 +1200,18 @@
     {"id": "CUPRA_REAR_DEFL_T",       "path": "Engine", "fmt": { "len": 8, "max": 84.915, "mul": 0.333,           "unit": "celsius" }, "name": "Temperature, rear deflector"},
     {"id": "CUPRA_CLIMATE_RR_DEFL_T", "path": "Engine", "fmt": { "len": 8, "max": 84.915,               "div": 3, "unit": "celsius" }, "name": "Rear deflector temperature"}
   ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "265C"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_BLOWER_I", "path": "Climate", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "amps" }, "name": "Blower current"}
+  ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "din": "03", "dbg": true, "cmd": {"22": "26ED"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_AIR_POLUTION",             "path": "Climate", "fmt": { "len": 8, "max": 12.7, "min": -12.7, "div": 10, "sign": true, "unit": "scalar" }, "name": "Air pollution level", "description": "0 means clean air."},
     {"id": "CUPRA_CLIMATE_AIR_POLUTION_LVL", "path": "Engine",  "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "scalar" }, "name": "Air pollution level"}
+  ]},
+{ "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "2758"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVAC_BLOWER_SPEED_IDX", "path": "Climate", "fmt": { "len": 8, "max": 5100, "mul": 20, "unit": "scalar" }, "name": "Fresh air blower speed index"}
   ]},
 { "hdr": "746", "rax": "7B0", "fcm1": true, "dbg": true, "cmd": {"22": "27C3"}, "freq": 1,
   "signals": [
@@ -8488,6 +8543,10 @@
   "signals": [
     {"id": "CUPRA_SOC_V3", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 250, "unit": "percent" }, "name": "State of charge", "suggestedMetric": "stateOfCharge"}
   ]},
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "0320"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_PARK_BRAKE_RAW", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Parking brake state, raw code"}
+  ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "0335"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_MOTOR_TRQ_FRONT", "path": "Drivetrain", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "newtonMeters" }, "name": "Motor torque, front"}
@@ -8729,6 +8788,10 @@
   "signals": [
     {"id": "CUPRA_MOTOR_TRQ_REQ", "path": "Drivetrain", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "newtonMeters" }, "name": "Motor torque requested"}
   ]},
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "2B16"}, "freq": 0.25,
+  "signals": [
+    {"id": "CUPRA_VSS_HI_RES", "path": "Movement", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed, high resolution", "suggestedMetric": "speed"}
+  ]},
 { "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "3DEF"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_SOC_FC00", "path": "Battery", "fmt": { "len": 16, "max": 100, "div": 100, "sign": true, "unit": "percent" }, "name": "State of charge, battery management system", "suggestedMetric": "stateOfCharge"},
@@ -8807,6 +8870,10 @@
     {"id": "CUPRA_SOC_V2",   "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20.4, "div": 46,  "add": -6.4, "unit": "percent" }, "name": "State of charge, displayed", "suggestedMetric": "stateOfCharge"},
     {"id": "CUPRA_SOC_V2",   "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 100,  "div": 250,              "unit": "percent" }, "name": "State of charge",            "suggestedMetric": "stateOfCharge"},
     {"id": "CUPRA_SOC_DISP", "path": "Battery", "fmt": { "len": 8, "max": 100,                                       "unit": "percent" }, "name": "Displayed state of charge"}
+  ]},
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "02B2"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_KL15_IDX", "path": "Electrical", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Terminal 15 state, raw code"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "fcm1": true, "dbg": true, "cmd": {"22": "02BD"}, "freq": 1,
   "signals": [
@@ -8960,7 +9027,8 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "fcm1": true, "dbg": true, "cmd": {"22": "1E3D"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500, "min": -42948172, "mul": -1, "div": 100, "add": 1500, "unit": "amps" }, "name": "DC battery current"}
+    {"id": "CUPRA_HVBAT_I_DC",     "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500,                "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"},
+    {"id": "CUPRA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500,               "min": -42948172, "mul": -1, "div": 100, "add": 1500,  "unit": "amps" }, "name": "DC battery current"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E3E"}, "freq": 1,
   "signals": [
@@ -9505,6 +9573,10 @@
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7C", "dbg": true, "cmd": {"22": "40C8"}, "freq": 1,
   "signals": [
     {"id": "CUPRA_ELDRIVE_MOTOR_RAD_SEC", "path": "Movement", "fmt": { "len": 32, "max": 1000, "unit": "scalar" }, "name": "Electric drive motor angular speed"}
+  ]},
+{ "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "4219"}, "freq": 5,
+  "signals": [
+    {"id": "CUPRA_HVBAT_STATE_CODE", "path": "Battery", "fmt": { "len": 8, "max": 254, "min": -1, "add": -1, "unit": "scalar" }, "name": "HV battery state code"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7C", "dbg": true, "cmd": {"22": "43B9"}, "freq": 1,
   "signals": [
