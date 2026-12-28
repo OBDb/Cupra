@@ -265,7 +265,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "028B"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.2949999999, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
+    {"id": "CUPRA_LV_SYS_I", "path": "Battery", "fmt": { "len": 32, "max": 4291967.295, "min": -3000, "div": 1000, "add": -3000, "unit": "amps" }, "name": "Low-voltage system current"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "084F"}, "freq": 5,
   "signals": [
@@ -318,10 +318,10 @@
   ]},
 { "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A09"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_SSB_C",     "path": "Battery", "fmt": { "len": 32, "max": 2147483,            "min": -2147483,     "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
-    {"id": "CUPRA_BAT_I",     "path": "Battery", "fmt": { "len": 32, "max": 2147483,            "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
-    {"id": "CUPRA_SSB_C_32",  "path": "Battery", "fmt": { "len": 32, "max": 1000,               "min": -1000,        "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
-    {"id": "CUPRA_MQB_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483.6469999999, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
+    {"id": "CUPRA_SSB_C",     "path": "Battery", "fmt": { "len": 32, "max": 2147483,     "min": -2147483,     "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
+    {"id": "CUPRA_BAT_I",     "path": "Battery", "fmt": { "len": 32, "max": 2147483,     "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"},
+    {"id": "CUPRA_SSB_C_32",  "path": "Battery", "fmt": { "len": 32, "max": 1000,        "min": -1000,        "div": 1000, "sign": true, "unit": "amps" }, "name": "Start/stop battery current"},
+    {"id": "CUPRA_MQB_BAT_I", "path": "Battery", "fmt": { "len": 32, "max": 2147483.647, "min": -2147483.648, "div": 1000, "sign": true, "unit": "amps" }, "name": "Battery current"}
   ]},
 { "hdr": "710", "rax": "77A", "dbg": true, "cmd": {"22": "2A0A"}, "freq": 1,
   "signals": [
@@ -1746,8 +1746,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D1"}, "freq": 3600,
   "signals": [
-    {"id": "CUPRA_INJ_3_RAIL_P_1",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,    "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"},
-    {"id": "CUPRA_PQ35_INJ_3_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"}
+    {"id": "CUPRA_INJ_3_RAIL_P_1",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,   "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"},
+    {"id": "CUPRA_PQ35_INJ_3_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 3 rail pressure calibration point 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D2"}, "freq": 3600,
   "signals": [
@@ -1755,8 +1755,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D3"}, "freq": 3600,
   "signals": [
-    {"id": "CUPRA_INJ_2_RAIL_P_1",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,    "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"},
-    {"id": "CUPRA_PQ35_INJ_2_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"}
+    {"id": "CUPRA_INJ_2_RAIL_P_1",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,   "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"},
+    {"id": "CUPRA_PQ35_INJ_2_RAIL_P_1", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 2 rail pressure calibration point 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D4"}, "freq": 1,
   "signals": [
@@ -1769,8 +1769,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D6"}, "freq": 3600,
   "signals": [
-    {"id": "CUPRA_INJ_1_RAIL_P_2",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,    "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"},
-    {"id": "CUPRA_PQ35_INJ_1_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"}
+    {"id": "CUPRA_INJ_1_RAIL_P_2",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,   "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"},
+    {"id": "CUPRA_PQ35_INJ_1_RAIL_P_2", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 1 rail pressure calibration point 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10D7"}, "freq": 1,
   "signals": [
@@ -1802,8 +1802,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10DE"}, "freq": 3600,
   "signals": [
-    {"id": "CUPRA_INJ_4_RAIL_P_3",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,    "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"},
-    {"id": "CUPRA_PQ35_INJ_4_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.63835, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"}
+    {"id": "CUPRA_INJ_4_RAIL_P_3",      "path": "Engine", "fmt": { "len": 16, "max": 1.63,   "min": -1.6384,              "div": 20000, "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"},
+    {"id": "CUPRA_PQ35_INJ_4_RAIL_P_3", "path": "Engine", "fmt": { "len": 16, "max": 1.6384, "min": -1.6384, "mul": 0.05, "div": 1000,  "sign": true, "unit": "milliseconds" }, "name": "Injector 4 rail pressure calibration point 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10DF"}, "freq": 3600,
   "signals": [
@@ -2237,7 +2237,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1160"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
+    {"id": "CUPRA_ODO_HD", "path": "Trips", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilometers" }, "name": "Odometer, high resolution", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "1161"}, "freq": 1,
   "signals": [
@@ -2249,7 +2249,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1167"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
+    {"id": "CUPRA_BATT_CHG_I", "path": "Battery", "fmt": { "len": 16, "max": 511.9844, "min": -512, "div": 64, "sign": true, "unit": "amps" }, "name": "Battery charge current, motor electronics"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1169"}, "freq": 1,
   "signals": [
@@ -2262,7 +2262,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116B"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
+    {"id": "CUPRA_BATT_PACK_V", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "Battery voltage, motor electronics", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "116F"}, "freq": 5,
   "signals": [
@@ -3251,7 +3251,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1505"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
+    {"id": "CUPRA_DISCHG_I_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Maximum discharge current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "1507"}, "freq": 3600,
   "signals": [
@@ -3264,11 +3264,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150A"}, "freq": 120,
   "signals": [
-    {"id": "CUPRA_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
+    {"id": "CUPRA_BATT_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, upper limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150B"}, "freq": 120,
   "signals": [
-    {"id": "CUPRA_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
+    {"id": "CUPRA_BATT_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "volts" }, "name": "HV battery voltage, lower limit"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1511"}, "freq": 5,
   "signals": [
@@ -3398,7 +3398,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1603"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.96875, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
+    {"id": "CUPRA_COMPRESSOR_I", "path": "Climate", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "amps" }, "name": "Compressor load current"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1604"}, "freq": 0.25,
   "signals": [
@@ -3406,7 +3406,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1607"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
+    {"id": "CUPRA_CHG_I_TARGET", "path": "Battery", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "amps" }, "name": "HV charge current target"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1610"}, "freq": 0.25,
   "signals": [
@@ -4545,7 +4545,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "304E"}, "freq": 30,
   "signals": [
-    {"id": "CUPRA_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.59375, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
+    {"id": "CUPRA_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.5938, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3056"}, "freq": 30,
   "signals": [
@@ -4589,7 +4589,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3803"}, "freq": 30,
   "signals": [
-    {"id": "CUPRA_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.964772, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
+    {"id": "CUPRA_TDI_DPF_RATE", "path": "Emissions", "fmt": { "len": 16, "max": 4.9648, "div": 13200, "unit": "scalar" }, "name": "Particulate filter loading rate, grams per mile"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3804"}, "freq": 0.25,
   "signals": [
@@ -4605,11 +4605,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3822"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_EOP_V2", "path": "Engine", "fmt": { "len": 16, "max": 157.5360576923, "div": 416, "unit": "psi" }, "name": "Engine oil pressure"}
+    {"id": "CUPRA_EOP_V2", "path": "Engine", "fmt": { "len": 16, "max": 157.5361, "div": 416, "unit": "psi" }, "name": "Engine oil pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3860"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_BARO_V2", "path": "Engine", "fmt": { "len": 16, "max": 255.99609375, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
+    {"id": "CUPRA_BARO_V2", "path": "Engine", "fmt": { "len": 16, "max": 255.9961, "div": 256, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "38BB"}, "freq": 5,
   "signals": [
@@ -4731,7 +4731,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A4F"}, "freq": 30,
   "signals": [
-    {"id": "CUPRA_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.258592, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
+    {"id": "CUPRA_TDI_DEF_AVG", "path": "Emissions", "fmt": { "len": 16, "max": 107.2586, "div": 611, "unit": "scalar" }, "name": "Mean diesel exhaust fluid use since refill, gallons per 1000 miles"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A51"}, "freq": 5,
   "signals": [
@@ -7675,11 +7675,11 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "dbg": true, "cmd": {"22": "1E0F"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_BMS_T_MIN",      "path": "Battery", "fmt": {           "len": 8,  "max": 155,        "min": -100,            "add": -100,               "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "CUPRA_BMS_T_MIN_V2",   "path": "Battery", "fmt": {           "len": 16, "max": 1023.984,                "div": 64,                            "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "CUPRA_HVBAT_T_MIN_V2", "path": "Battery", "fmt": {           "len": 16, "max": 511.984375, "min": -512, "div": 64,              "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
-    {"id": "CUPRA_BMS_T_MIN_CELL", "path": "Battery", "fmt": {"bix": 8,  "len": 8,  "max": 255,                                                           "unit": "scalar"  }, "name": "HV battery temperature, minimum, cell number"},
-    {"id": "CUPRA_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                                           "unit": "scalar"  }, "name": "HV battery coldest sensor"}
+    {"id": "CUPRA_BMS_T_MIN",      "path": "Battery", "fmt": {           "len": 8,  "max": 155,      "min": -100,            "add": -100,               "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "CUPRA_BMS_T_MIN_V2",   "path": "Battery", "fmt": {           "len": 16, "max": 1023.984,              "div": 64,                            "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "CUPRA_HVBAT_T_MIN_V2", "path": "Battery", "fmt": {           "len": 16, "max": 511.9844, "min": -512, "div": 64,              "sign": true, "unit": "celsius" }, "name": "HV battery temperature, minimum"},
+    {"id": "CUPRA_BMS_T_MIN_CELL", "path": "Battery", "fmt": {"bix": 8,  "len": 8,  "max": 255,                                                         "unit": "scalar"  }, "name": "HV battery temperature, minimum, cell number"},
+    {"id": "CUPRA_HVBAT_T_MIN_NO", "path": "Battery", "fmt": {"bix": 24, "len": 8,  "max": 255,                                                         "unit": "scalar"  }, "name": "HV battery coldest sensor"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "din": "03", "dbg": true, "cmd": {"22": "1E10"}, "freq": 1,
   "signals": [
@@ -8328,7 +8328,7 @@
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "74BB"}, "freq": 300,
   "signals": [
-    {"id": "CUPRA_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9990234375, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
+    {"id": "CUPRA_HV_INTERLOCK_DET_I", "path": "Battery", "fmt": { "len": 16, "max": 63.9991, "div": 1024, "unit": "milliamps" }, "name": "HV interlock detector current"}
   ]},
 { "hdr": "7E5", "rax": "7ED", "dbg": true, "cmd": {"22": "74BC"}, "freq": 5,
   "signals": [
@@ -9027,12 +9027,12 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "fcm1": true, "dbg": true, "cmd": {"22": "1E3D"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_HVBAT_I_DC",     "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500,                "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"},
-    {"id": "CUPRA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500,               "min": -42948172, "mul": -1, "div": 100, "add": 1500,  "unit": "amps" }, "name": "DC battery current"}
+    {"id": "CUPRA_HVBAT_I_DC",     "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500,                "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC"},
+    {"id": "CUPRA_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1500,        "min": -42948172, "mul": -1, "div": 100, "add": 1500,  "unit": "amps" }, "name": "DC battery current"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E3E"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.950000003, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, alternate"}
+    {"id": "CUPRA_HVBAT_I_DC_2", "path": "Battery", "fmt": { "len": 32, "max": 42948172.95, "min": -1500, "div": 100, "add": -1500, "unit": "amps" }, "name": "Battery current, DC, alternate"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "dbg": true, "cmd": {"22": "1E40"}, "freq": 1,
   "signals": [
@@ -9670,7 +9670,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE00B9", "pri": "17", "tst": "B9", "dbg": true, "cmd": {"22": "465D"}, "freq": 1,
   "signals": [
-    {"id": "CUPRA_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.998046875, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
+    {"id": "CUPRA_DC_DC_V", "path": "Battery", "fmt": { "len": 16, "max": 127.9981, "div": 512, "unit": "volts" }, "name": "DC-DC voltage"}
   ]}
 ]
 }
